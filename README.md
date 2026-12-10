@@ -37,7 +37,7 @@ Total: **6,534** lines of code across **22** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 924 · **Forks**: 35 · **Open issues**: 159 · **Contributors**: 14
+- **Stars**: 923 · **Forks**: 35 · **Open issues**: 159 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **6,534** lines of code across **22** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 0 | 0 | 3 | 0 | 4 | 0 |
-| last720d | 2024-12-19 | 3 | 6 | 4 | 1 | 9 | 25 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 0 | 0 | 3 | 0 | 4 | 0 |
+| last720d | 2024-12-20 | 3 | 6 | 4 | 1 | 9 | 25 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for felix lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:39:46Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:31:28Z._
